@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_native_title">Video player</string>
+    <string name="player_engine_tap">Нажмите «Открыть плеер» на видео</string>
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_native_back">Return to page</string>
+    <string name="player_native_rotate">Rotate video</string>
+    <string name="player_scale">Масштаб видео</string>
+    <string name="player_scale_fit">Вписать — без обрезки</string>
+    <string name="player_scale_cover">Заполнить — с обрезкой</string>
+    <string name="player_scale_stretch">Растянуть — на весь экран</string>
+    <string name="player_mirror">Зеркальное отражение</string>
+    <string name="player_mirror_horizontal">По горизонтали</string>
+    <string name="player_mirror_vertical">По вертикали</string>
+    <string name="player_native_mute">Mute</string>
+    <string name="player_native_unmute">Unmute</string>
+    <string name="player_native_seek_back">−5 s</string>
+    <string name="player_native_seek_forward">+5 s</string>
+    <string name="player_native_failed">The video could not be opened separately. Playback has been returned to the page.</string>
+    <string name="player_native_unsupported">Это видео пока не удалось открыть в плеере. Его можно продолжить смотреть на странице.</string>
+    <string name="app_name">Upgrid Browser</string>
+    <string name="omnibar_hint">Search or enter address</string>
+
+    <!-- Start page -->
+    <string name="start_page_tagline">Search the web. Quietly ad-free.</string>
+
+    <!-- Bottom bar / nav -->
+    <string name="nav_back">Back</string>
+    <string name="nav_forward">Forward</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_reload">Reload</string>
+    <string name="nav_tabs">Tabs</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_pip">Picture in picture</string>
+    <string name="nav_adblock">AdBlock</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_reader">Reader view</string>
+
+    <!-- Generic shorts -->
+    <string name="coming_soon">Coming soon</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_search">Search engine</string>
+    <string name="settings_section_history">Search history</string>
+    <string name="settings_clear_history">Clear history</string>
+    <string name="settings_section_player">Video player</string>
+    <string name="settings_seek_step">Double-tap seek step</string>
+    <string name="settings_seek_option">%1$d seconds</string>
+
+    <!-- Topbar -->
+    <string name="nav_video_pip">Open video in PiP</string>
+
+    <!-- Built-in video player -->
+    <string name="player_no_video">No video found on this page</string>
+    <string name="player_seek_back">−%1$d s</string>
+    <string name="player_seek_forward">+%1$d s</string>
+    <string name="player_volume">Volume %1$d%%</string>
+    <string name="player_brightness">Brightness %1$d%%</string>
+
+    <!-- App menu (popup) -->
+    <string name="menu_new_tab">New tab</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_close_tab">Close tab</string>
+    <string name="menu_adblock">AdBlock</string>
+    <string name="menu_adblock_state_on">ON</string>
+    <string name="menu_adblock_state_off">OFF</string>
+    <string name="menu_find_in_page">Find in page</string>
+    <string name="menu_desktop_site">Desktop site</string>
+    <string name="menu_bookmarks">Bookmarks</string>
+    <string name="menu_history">History</string>
+    <string name="menu_downloads">Downloads</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_settings_subtitle">Coming soon</string>
+    <string name="menu_pill_soon">Soon</string>
+
+    <!-- Legacy strings — kept for backwards compat with menu/app_menu.xml until
+         we delete it; safe to remove once that resource file is gone. -->
+    <string name="menu_adblock_on">AdBlock: ON</string>
+    <string name="menu_adblock_off">AdBlock: OFF</string>
+
+    <!-- Tabs tray -->
+    <string name="tabs_tray_title">Tabs</string>
+    <string name="tabs_tray_title_count">Tabs · %1$d</string>
+    <string name="tabs_tray_close">Close tab</string>
+    <string name="tabs_tray_close_all">Close all</string>
+    <string name="tabs_tray_new">New</string>
+    <string name="tabs_tray_empty_title">Your tabs will appear here.</string>
+    <string name="tabs_tray_empty_subtitle">Use tabs to browse multiple pages at once.</string>
+    <string name="player_not_ready">Player is starting. Please try again in a moment.</string>
+    <string name="player_fullscreen_failed">Unable to open this video in the player. Start it on the page and try again.</string>
+</resources>
